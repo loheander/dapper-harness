@@ -1,7 +1,7 @@
 # dapper-harness
 
 A reusable harness for running LLM agents in research studies: an agent session loop
-over an OpenAI-compatible endpoint (LiteLLM), a sandboxed workspace, a base set of
+over any model API through LiteLLM (Anthropic, OpenAI, vLLM, Ollama, DeepSeek and more), a sandboxed workspace, a base set of
 tools, guards that end a session, and verbatim traces and counters.
 
 Status: pre-alpha. No code yet. The first work is a set of ADRs (`docs/adr/`) that
